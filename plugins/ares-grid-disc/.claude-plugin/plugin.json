@@ -1,0 +1,9 @@
+{
+  "name": "ares-grid-disc",
+  "version": "1.0.0",
+  "description": "Replaces the Claude Code welcome mascot with a small red identity disc that rezzes in at launch",
+  "author": { "name": "sn-sniper" },
+  "license": "MIT",
+  "repository": "https://github.com/sn-sniper/ares-grid",
+  "types": "./types/index.d.ts"
+}

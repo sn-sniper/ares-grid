@@ -1,0 +1,12 @@
+{
+  "name": "ares-grid",
+  "owner": { "name": "sn-sniper" },
+  "description": "Ares Grid: a red-on-black neon theme for Claude Code",
+  "plugins": [
+    {
+      "name": "ares-grid-disc",
+      "source": "./plugins/ares-grid-disc",
+      "description": "Replaces the welcome mascot with a red identity disc"
+    }
+  ]
+}
